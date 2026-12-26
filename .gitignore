@@ -2,3 +2,5 @@
 *.log
 node_modules/
 .built
+__pycache__/
+*.pyc

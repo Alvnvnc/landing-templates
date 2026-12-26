@@ -19,7 +19,7 @@ If you are a rights holder and want a reconstruction or asset removed, please op
 - **Payload CMS** (`payload`) — https://payloadcms.com/
 - **Cadro** (`cadro`) — https://www.cadro.com/
 - **Edoardo Lunardi** (`lunardi`) — https://www.edoardolunardi.dev/
-- **Energy Park** (`energypark`) — not included (Domain mati: sertifikat TLS untuk guk1007.siteground.eu, isi halaman hanya default vhost SiteGround.)
+- **Energy Park** (`energypark`) — not included (domain dead: TLS certificate resolves to guk1007.siteground.eu; only the SiteGround default vhost responds.)
 - **Analogue Foundation** (`analogue`) — https://analoguefoundation.com/
 - **Oz Gultekin** (`ozgur`) — https://ozgur.design
 - **Sala Art Jove** (`saladartjove`) — https://saladartjove.cat/

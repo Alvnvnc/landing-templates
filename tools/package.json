@@ -1,0 +1,13 @@
+{
+  "name": "landing-templates-tools",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local browser verification tools for the landing-templates repository.",
+  "scripts": {
+    "verify": "node verify_sites.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.63.0"
+  }
+}
