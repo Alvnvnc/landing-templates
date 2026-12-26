@@ -18,7 +18,7 @@ Each website was rebuilt from measured page evidence (DOM geometry, computed sty
 |---|---|---|---|---|
 | [`alphamark`](websites/alphamark/) | [Alphamark™](https://alphamark.design) | [`index.html`](websites/alphamark/index.html) | [`alphamark.zip`](packages/alphamark.zip) | Passed — Built; HTTP + offline checks passed. |
 | [`kerna`](websites/kerna/) | [Kerna Studio](https://www.kerna.studio/) | [`index.html`](websites/kerna/index.html) | [`kerna.zip`](packages/kerna.zip) | Passed — Built; HTTP + offline checks passed. |
-| [`sstr`](websites/sstr/) | [SSTR – Friction Reduction](https://sstr.tech/en/) | [`index.html`](websites/sstr/index.html) | [`sstr.zip`](packages/sstr.zip) | Passed — Scrollport and pseudo fixes; height corrected to 14114px; text ratio 0.83. |
+| [`sstr`](websites/sstr/) | [SSTR – Friction Reduction](https://sstr.tech/en/) | [`index.html`](websites/sstr/index.html) | [`sstr.zip`](packages/sstr.zip) | Passed — Scrollport and pseudo fixes; height 14114px vs live 14062px; text coverage ~0.87; top-fold MAE 7.30. |
 | [`function`](websites/function/) | [FUNCTION](https://function10.ca/) | [`index.html`](websites/function/index.html) | [`function.zip`](packages/function.zip) | Passed — Built; HTTP + offline checks passed. |
 | [`mja`](websites/mja/) | [Maria João Abrantes](http://www.mariajoaoabrantes.work/) | [`index.html`](websites/mja/index.html) | [`mja.zip`](packages/mja.zip) | Passed — Built; HTTP + offline checks passed. |
 | [`pittogramma`](websites/pittogramma/) | [Pittogramma – Digital Platform](https://www.pittogramma.xyz/) | [`index.html`](websites/pittogramma/index.html) | [`pittogramma.zip`](packages/pittogramma.zip) | Passed — Built; HTTP + offline checks passed. |
@@ -31,7 +31,7 @@ Each website was rebuilt from measured page evidence (DOM geometry, computed sty
 | [`analogue`](websites/analogue/) | [Analogue Foundation](https://analoguefoundation.com/) | [`index.html`](websites/analogue/index.html) | [`analogue.zip`](packages/analogue.zip) | Passed — Verified; SVG/pseudo fixes; responsive desktop/tablet/mobile variants. |
 | [`ozgur`](websites/ozgur/) | [Oz Gultekin](https://ozgur.design) | [`index.html`](websites/ozgur/index.html) | [`ozgur.zip`](packages/ozgur.zip) | Passed — Built; HTTP + offline checks passed. |
 | [`saladartjove`](websites/saladartjove/) | [Sala Art Jove](https://saladartjove.cat/) | [`index.html`](websites/saladartjove/index.html) | [`saladartjove.zip`](packages/saladartjove.zip) | Passed — Built, but live DOM was empty during baseline audit (empty-live-dom). |
-| [`okada`](websites/okada/) | [Tomoya Okada – portfolio v6](https://v6.usestate.org/) | [`index.html`](websites/okada/index.html) | [`okada.zip`](packages/okada.zip) | Passed — Static window-scroll model; live uses an internal .lenis scroll container (document height differs). |
+| [`okada`](websites/okada/) | [Tomoya Okada – portfolio v6](https://v6.usestate.org/) | [`index.html`](websites/okada/index.html) | [`okada.zip`](packages/okada.zip) | Passed — Window-scroll emulation over a fixed 900px stage; live scrolls inside a `.lenis` container (doc 900 / scrollHeight 11468; template doc 11495). |
 | [`enecom`](websites/enecom/) | [Enecom](https://www.enecompower.com/) | [`index.html`](websites/enecom/index.html) | [`enecom.zip`](packages/enecom.zip) | Passed — Built; HTTP + offline checks passed. |
 | [`gokul`](websites/gokul/) | [Gokul krishnan](http://gokulkrishnan.com/) | [`index.html`](websites/gokul/index.html) | [`gokul.zip`](packages/gokul.zip) | Passed — Built; HTTP + offline checks passed. |
 | [`kostya`](websites/kostya/) | [Kostya Farber's Website](https://kostyafarber.com/) | [`index.html`](websites/kostya/index.html) | [`kostya.zip`](packages/kostya.zip) | Passed — Built; HTTP + offline checks passed. |
@@ -70,8 +70,8 @@ These are reconstructions, not production clones:
 - Interactive states are replayed only where they were explicitly measured and recorded. Not every live control or navigation flow works.
 - `payload`: measured content parity and footer theme interaction; top-fold screenshot still differs from the live page.
 - `analogue`: responsive variants promoted with controlled evidence; not pixel-identical.
-- `sstr`: document height and text coverage improved, but text ratio remains about 0.83 and live top-fold audit did not return to the top after the full-scroll sweep.
-- `okada`: rebuilt as a window-scroll page with scroll-driven transforms; live uses an internal `.lenis` scroll container, so document height differs.
+- `sstr`: re-audit with instant scroll-to-top gives top-fold MAE 7.30 (within 2px 88.6%), height 14114 vs live 14062, template text 4083 vs live 4696 (ratio 0.87; live text varies 4696–4918 across runs), collisions 9 vs 16. Main visible copy renders, but some SVG chart labels are missing and the live hero is video so the captured frame/crop differs.
+- `okada`: rebuilt as a window-scroll page (document height 11495) that translates a fixed 900px stage; live keeps document height 900 and scrolls inside a `.lenis` container (`clientHeight 900`, `scrollHeight 11468`). The internal scroll-container model is not reconstructed; no height parity is claimed.
 - `kbnk`: captured on the initial slide (`Holsten Viertel`) at 1440×900; vertical facts and immediate neighbour slides match the measured layout, but wheel/arrow navigation between the 16 live slides is not reconstructed and the animated typewriter wordmark is static.
 - Some pages still contain layout collisions or missing text/media compared with their sources.
 
