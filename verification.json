@@ -1,0 +1,570 @@
+{
+  "websiteCount": 19,
+  "passed": 18,
+  "failed": 1,
+  "failedSlugs": [
+    "kbnk"
+  ],
+  "unavailable": [
+    "energypark"
+  ],
+  "websites": [
+    {
+      "slug": "alphamark",
+      "name": "Alphamark™",
+      "status": "built",
+      "http": {
+        "ok": true,
+        "desktopH": 10951,
+        "mobileH": 13540,
+        "textChars": 3818,
+        "overflowX": 0,
+        "consoleErrors": 0,
+        "failedRequests": 0
+      },
+      "file": {
+        "roots": 1,
+        "textChars": 3737,
+        "externalRequests": [],
+        "failures": [],
+        "brokenImgsAboveFold": 0
+      },
+      "checks": {
+        "httpRender": true,
+        "fileRootRendered": true,
+        "fileHasText": true,
+        "fileNoExternalRequests": true,
+        "fileNoFailures": true
+      },
+      "ok": true
+    },
+    {
+      "slug": "kerna",
+      "name": "Kerna Studio",
+      "status": "built",
+      "http": {
+        "ok": true,
+        "desktopH": 6571,
+        "mobileH": 8065,
+        "textChars": 2158,
+        "overflowX": 0,
+        "consoleErrors": 0,
+        "failedRequests": 0
+      },
+      "file": {
+        "roots": 1,
+        "textChars": 2137,
+        "externalRequests": [],
+        "failures": [],
+        "brokenImgsAboveFold": 0
+      },
+      "checks": {
+        "httpRender": true,
+        "fileRootRendered": true,
+        "fileHasText": true,
+        "fileNoExternalRequests": true,
+        "fileNoFailures": true
+      },
+      "ok": true
+    },
+    {
+      "slug": "sstr",
+      "name": "SSTR – Friction Reduction",
+      "status": "built",
+      "http": {
+        "ok": true,
+        "desktopH": 14114,
+        "mobileH": 21653,
+        "textChars": 4115,
+        "overflowX": 0,
+        "consoleErrors": 0,
+        "failedRequests": 0
+      },
+      "file": {
+        "roots": 1,
+        "textChars": 4083,
+        "externalRequests": [],
+        "failures": [],
+        "brokenImgsAboveFold": 0
+      },
+      "checks": {
+        "httpRender": true,
+        "fileRootRendered": true,
+        "fileHasText": true,
+        "fileNoExternalRequests": true,
+        "fileNoFailures": true
+      },
+      "ok": true
+    },
+    {
+      "slug": "function",
+      "name": "FUNCTION",
+      "status": "built",
+      "http": {
+        "ok": true,
+        "desktopH": 8469,
+        "mobileH": 8519,
+        "textChars": 937,
+        "overflowX": 0,
+        "consoleErrors": 0,
+        "failedRequests": 0
+      },
+      "file": {
+        "roots": 1,
+        "textChars": 933,
+        "externalRequests": [],
+        "failures": [],
+        "brokenImgsAboveFold": 0
+      },
+      "checks": {
+        "httpRender": true,
+        "fileRootRendered": true,
+        "fileHasText": true,
+        "fileNoExternalRequests": true,
+        "fileNoFailures": true
+      },
+      "ok": true
+    },
+    {
+      "slug": "mja",
+      "name": "Maria João Abrantes",
+      "status": "built",
+      "http": {
+        "ok": true,
+        "desktopH": 7616,
+        "mobileH": 8018,
+        "textChars": 2298,
+        "overflowX": 0,
+        "consoleErrors": 0,
+        "failedRequests": 0
+      },
+      "file": {
+        "roots": 1,
+        "textChars": 2277,
+        "externalRequests": [],
+        "failures": [],
+        "brokenImgsAboveFold": 0
+      },
+      "checks": {
+        "httpRender": true,
+        "fileRootRendered": true,
+        "fileHasText": true,
+        "fileNoExternalRequests": true,
+        "fileNoFailures": true
+      },
+      "ok": true
+    },
+    {
+      "slug": "pittogramma",
+      "name": "Pittogramma – Digital Platform",
+      "status": "built",
+      "http": {
+        "ok": true,
+        "desktopH": 5154,
+        "mobileH": 11503,
+        "textChars": 1668,
+        "overflowX": 0,
+        "consoleErrors": 0,
+        "failedRequests": 0
+      },
+      "file": {
+        "roots": 1,
+        "textChars": 1661,
+        "externalRequests": [],
+        "failures": [],
+        "brokenImgsAboveFold": 0
+      },
+      "checks": {
+        "httpRender": true,
+        "fileRootRendered": true,
+        "fileHasText": true,
+        "fileNoExternalRequests": true,
+        "fileNoFailures": true
+      },
+      "ok": true
+    },
+    {
+      "slug": "apoha",
+      "name": "Apoha",
+      "status": "built",
+      "http": {
+        "ok": true,
+        "desktopH": 1625,
+        "mobileH": 2348,
+        "textChars": 597,
+        "overflowX": 0,
+        "consoleErrors": 0,
+        "failedRequests": 0
+      },
+      "file": {
+        "roots": 1,
+        "textChars": 594,
+        "externalRequests": [],
+        "failures": [],
+        "brokenImgsAboveFold": 0
+      },
+      "checks": {
+        "httpRender": true,
+        "fileRootRendered": true,
+        "fileHasText": true,
+        "fileNoExternalRequests": true,
+        "fileNoFailures": true
+      },
+      "ok": true
+    },
+    {
+      "slug": "gorilla",
+      "name": "Gorilla Cash",
+      "status": "built",
+      "http": {
+        "ok": true,
+        "desktopH": 5409,
+        "mobileH": 15960,
+        "textChars": 1124,
+        "overflowX": 0,
+        "consoleErrors": 0,
+        "failedRequests": 0
+      },
+      "file": {
+        "roots": 1,
+        "textChars": 1118,
+        "externalRequests": [],
+        "failures": [],
+        "brokenImgsAboveFold": 0
+      },
+      "checks": {
+        "httpRender": true,
+        "fileRootRendered": true,
+        "fileHasText": true,
+        "fileNoExternalRequests": true,
+        "fileNoFailures": true
+      },
+      "ok": true
+    },
+    {
+      "slug": "payload",
+      "name": "Payload CMS",
+      "status": "built",
+      "http": {
+        "ok": true,
+        "desktopH": 6503,
+        "mobileH": 6379,
+        "textChars": 4153,
+        "overflowX": 0,
+        "consoleErrors": 0,
+        "failedRequests": 0
+      },
+      "file": {
+        "roots": 1,
+        "textChars": 4134,
+        "externalRequests": [],
+        "failures": [],
+        "brokenImgsAboveFold": 0
+      },
+      "checks": {
+        "httpRender": true,
+        "fileRootRendered": true,
+        "fileHasText": true,
+        "fileNoExternalRequests": true,
+        "fileNoFailures": true
+      },
+      "ok": true
+    },
+    {
+      "slug": "cadro",
+      "name": "Cadro",
+      "status": "built",
+      "http": {
+        "ok": true,
+        "desktopH": 6547,
+        "mobileH": 9152,
+        "textChars": 2672,
+        "overflowX": 0,
+        "consoleErrors": 0,
+        "failedRequests": 0
+      },
+      "file": {
+        "roots": 1,
+        "textChars": 2670,
+        "externalRequests": [],
+        "failures": [],
+        "brokenImgsAboveFold": 0
+      },
+      "checks": {
+        "httpRender": true,
+        "fileRootRendered": true,
+        "fileHasText": true,
+        "fileNoExternalRequests": true,
+        "fileNoFailures": true
+      },
+      "ok": true
+    },
+    {
+      "slug": "lunardi",
+      "name": "Edoardo Lunardi",
+      "status": "built",
+      "http": {
+        "ok": true,
+        "desktopH": 900,
+        "mobileH": 7880,
+        "textChars": 969,
+        "overflowX": 0,
+        "consoleErrors": 0,
+        "failedRequests": 0
+      },
+      "file": {
+        "roots": 1,
+        "textChars": 961,
+        "externalRequests": [],
+        "failures": [],
+        "brokenImgsAboveFold": 0
+      },
+      "checks": {
+        "httpRender": true,
+        "fileRootRendered": true,
+        "fileHasText": true,
+        "fileNoExternalRequests": true,
+        "fileNoFailures": true
+      },
+      "ok": true
+    },
+    {
+      "slug": "energypark",
+      "status": "unavailable",
+      "ok": null,
+      "reason": "Domain mati: sertifikat TLS untuk guk1007.siteground.eu, isi halaman hanya default vhost SiteGround."
+    },
+    {
+      "slug": "analogue",
+      "name": "Analogue Foundation",
+      "status": "built",
+      "http": {
+        "ok": true,
+        "desktopH": 14068,
+        "mobileH": 10390,
+        "textChars": 4644,
+        "overflowX": 0,
+        "consoleErrors": 0,
+        "failedRequests": 0
+      },
+      "file": {
+        "roots": 1,
+        "textChars": 4560,
+        "externalRequests": [],
+        "failures": [],
+        "brokenImgsAboveFold": 0
+      },
+      "checks": {
+        "httpRender": true,
+        "fileRootRendered": true,
+        "fileHasText": true,
+        "fileNoExternalRequests": true,
+        "fileNoFailures": true
+      },
+      "ok": true
+    },
+    {
+      "slug": "ozgur",
+      "name": "Oz Gultekin",
+      "status": "built",
+      "http": {
+        "ok": true,
+        "desktopH": 14239,
+        "mobileH": 21857,
+        "textChars": 7432,
+        "overflowX": 0,
+        "consoleErrors": 0,
+        "failedRequests": 0
+      },
+      "file": {
+        "roots": 1,
+        "textChars": 7378,
+        "externalRequests": [],
+        "failures": [],
+        "brokenImgsAboveFold": 0
+      },
+      "checks": {
+        "httpRender": true,
+        "fileRootRendered": true,
+        "fileHasText": true,
+        "fileNoExternalRequests": true,
+        "fileNoFailures": true
+      },
+      "ok": true
+    },
+    {
+      "slug": "saladartjove",
+      "name": "Sala Art Jove",
+      "status": "built",
+      "http": {
+        "ok": true,
+        "desktopH": 4283,
+        "mobileH": 13509,
+        "textChars": 1659,
+        "overflowX": 0,
+        "consoleErrors": 0,
+        "failedRequests": 0
+      },
+      "file": {
+        "roots": 1,
+        "textChars": 1654,
+        "externalRequests": [],
+        "failures": [],
+        "brokenImgsAboveFold": 0
+      },
+      "checks": {
+        "httpRender": true,
+        "fileRootRendered": true,
+        "fileHasText": true,
+        "fileNoExternalRequests": true,
+        "fileNoFailures": true
+      },
+      "ok": true
+    },
+    {
+      "slug": "okada",
+      "name": "Tomoya Okada – portfolio v6",
+      "status": "built",
+      "http": {
+        "ok": true,
+        "desktopH": 11495,
+        "mobileH": 8531,
+        "textChars": 1574,
+        "overflowX": 0,
+        "consoleErrors": 0,
+        "failedRequests": 0
+      },
+      "file": {
+        "roots": 1,
+        "textChars": 1540,
+        "externalRequests": [],
+        "failures": [],
+        "brokenImgsAboveFold": 0
+      },
+      "checks": {
+        "httpRender": true,
+        "fileRootRendered": true,
+        "fileHasText": true,
+        "fileNoExternalRequests": true,
+        "fileNoFailures": true
+      },
+      "ok": true
+    },
+    {
+      "slug": "enecom",
+      "name": "Enecom",
+      "status": "built",
+      "http": {
+        "ok": true,
+        "desktopH": 5778,
+        "mobileH": 6663,
+        "textChars": 1762,
+        "overflowX": 0,
+        "consoleErrors": 0,
+        "failedRequests": 0
+      },
+      "file": {
+        "roots": 1,
+        "textChars": 1730,
+        "externalRequests": [],
+        "failures": [],
+        "brokenImgsAboveFold": 0
+      },
+      "checks": {
+        "httpRender": true,
+        "fileRootRendered": true,
+        "fileHasText": true,
+        "fileNoExternalRequests": true,
+        "fileNoFailures": true
+      },
+      "ok": true
+    },
+    {
+      "slug": "gokul",
+      "name": "Gokul krishnan",
+      "status": "built",
+      "http": {
+        "ok": true,
+        "desktopH": 8507,
+        "mobileH": 5138,
+        "textChars": 731,
+        "overflowX": 0,
+        "consoleErrors": 0,
+        "failedRequests": 0
+      },
+      "file": {
+        "roots": 1,
+        "textChars": 693,
+        "externalRequests": [],
+        "failures": [],
+        "brokenImgsAboveFold": 0
+      },
+      "checks": {
+        "httpRender": true,
+        "fileRootRendered": true,
+        "fileHasText": true,
+        "fileNoExternalRequests": true,
+        "fileNoFailures": true
+      },
+      "ok": true
+    },
+    {
+      "slug": "kostya",
+      "name": "Kostya Farber's Website",
+      "status": "built",
+      "http": {
+        "ok": true,
+        "desktopH": 1117,
+        "mobileH": 931,
+        "textChars": 385,
+        "overflowX": 0,
+        "consoleErrors": 0,
+        "failedRequests": 0
+      },
+      "file": {
+        "roots": 1,
+        "textChars": 376,
+        "externalRequests": [],
+        "failures": [],
+        "brokenImgsAboveFold": 0
+      },
+      "checks": {
+        "httpRender": true,
+        "fileRootRendered": true,
+        "fileHasText": true,
+        "fileNoExternalRequests": true,
+        "fileNoFailures": true
+      },
+      "ok": true
+    },
+    {
+      "slug": "kbnk",
+      "name": "kbnk architects",
+      "status": "built",
+      "http": {
+        "ok": false,
+        "desktopH": 2438,
+        "mobileH": 4275,
+        "textChars": 78,
+        "overflowX": 0,
+        "consoleErrors": 0,
+        "failedRequests": 0
+      },
+      "file": {
+        "roots": 1,
+        "textChars": 78,
+        "externalRequests": [],
+        "failures": [],
+        "brokenImgsAboveFold": 0
+      },
+      "checks": {
+        "httpRender": false,
+        "fileRootRendered": true,
+        "fileHasText": true,
+        "fileNoExternalRequests": true,
+        "fileNoFailures": true
+      },
+      "ok": false
+    }
+  ]
+}
