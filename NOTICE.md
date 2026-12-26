@@ -33,4 +33,4 @@ If you are a rights holder and want a reconstruction or asset removed, please op
 
 - Fonts and media files are included locally only so the static pages can render offline.
 - Reconstructed page source bundles were generated from measured evidence; they are not original site source code.
-- `kbnk` is included as an incomplete preview; `saladartjove` has no valid live-fidelity comparison; `energypark` could not be reached.
+- `kbnk` captures one active slide statically (Swiper navigation is not reconstructed); `saladartjove` has no valid live-fidelity comparison; `energypark` could not be reached.

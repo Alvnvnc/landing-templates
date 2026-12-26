@@ -1,10 +1,8 @@
 {
   "websiteCount": 19,
-  "passed": 18,
-  "failed": 1,
-  "failedSlugs": [
-    "kbnk"
-  ],
+  "passed": 19,
+  "failed": 0,
+  "failedSlugs": [],
   "unavailable": [
     "energypark"
   ],
@@ -542,29 +540,29 @@
       "name": "kbnk architects",
       "status": "built",
       "http": {
-        "ok": false,
-        "desktopH": 2438,
-        "mobileH": 4275,
-        "textChars": 78,
+        "ok": true,
+        "desktopH": 900,
+        "mobileH": 864,
+        "textChars": 418,
         "overflowX": 0,
         "consoleErrors": 0,
         "failedRequests": 0
       },
       "file": {
         "roots": 1,
-        "textChars": 78,
+        "textChars": 418,
         "externalRequests": [],
         "failures": [],
         "brokenImgsAboveFold": 0
       },
       "checks": {
-        "httpRender": false,
+        "httpRender": true,
         "fileRootRendered": true,
         "fileHasText": true,
         "fileNoExternalRequests": true,
         "fileNoFailures": true
       },
-      "ok": false
+      "ok": true
     }
   ]
 }

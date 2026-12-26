@@ -35,13 +35,13 @@ Each website was rebuilt from measured page evidence (DOM geometry, computed sty
 | [`enecom`](websites/enecom/) | [Enecom](https://www.enecompower.com/) | [`index.html`](websites/enecom/index.html) | [`enecom.zip`](packages/enecom.zip) | Passed — Built; HTTP + offline checks passed. |
 | [`gokul`](websites/gokul/) | [Gokul krishnan](http://gokulkrishnan.com/) | [`index.html`](websites/gokul/index.html) | [`gokul.zip`](packages/gokul.zip) | Passed — Built; HTTP + offline checks passed. |
 | [`kostya`](websites/kostya/) | [Kostya Farber's Website](https://kostyafarber.com/) | [`index.html`](websites/kostya/index.html) | [`kostya.zip`](packages/kostya.zip) | Passed — Built; HTTP + offline checks passed. |
-| [`kbnk`](websites/kbnk/) | [kbnk architects](https://www.kbnk.de/) | [`index.html`](websites/kbnk/index.html) | [`kbnk.zip`](packages/kbnk.zip) | Preview — Preview only — verifier fails (78 text chars); Swiper cube slider incomplete. |
+| [`kbnk`](websites/kbnk/) | [kbnk architects](https://www.kbnk.de/) | [`index.html`](websites/kbnk/index.html) | [`kbnk.zip`](packages/kbnk.zip) | Passed — Static initial slide (`Holsten Viertel`); vertical facts and neighbour slides render; Swiper wheel/arrow navigation is not reconstructed. |
 
 ## Verification summary
 
 - **19** website roots and **19** ZIP packages are included.
-- **18 of 19** built sites pass the HTTP-root and offline `file://` checks recorded in `verification.json`.
-- **`kbnk` is preview only** and fails the verifier (78 text characters; threshold is >200). Its horizontal Swiper cube content is not fully reconstructed.
+- **19 of 19** built sites pass the HTTP-root and offline `file://` checks recorded in `verification.json`.
+- **`kbnk`** passes the technical checks on its captured initial slide, but the live Swiper deck (16 slides driven by wheel/arrow keys) is not replayed; the typewriter logo is shown as static text in black.
 - **`energypark` is not included** because the source domain is dead.
 - **`saladartjove`** is built, but the live page DOM was empty during baseline audit, so it has no valid live-fidelity comparison.
 - Technical verification passing **does not** mean visual or behavioural parity. See [Fidelity limitations](#fidelity-limitations).
@@ -72,7 +72,7 @@ These are reconstructions, not production clones:
 - `analogue`: responsive variants promoted with controlled evidence; not pixel-identical.
 - `sstr`: document height and text coverage improved, but text ratio remains about 0.83 and live top-fold audit did not return to the top after the full-scroll sweep.
 - `okada`: rebuilt as a window-scroll page with scroll-driven transforms; live uses an internal `.lenis` scroll container, so document height differs.
-- `kbnk`: preview only; the cube-style Swiper slider is incomplete.
+- `kbnk`: captured on the initial slide (`Holsten Viertel`) at 1440×900; vertical facts and immediate neighbour slides match the measured layout, but wheel/arrow navigation between the 16 live slides is not reconstructed and the animated typewriter wordmark is static.
 - Some pages still contain layout collisions or missing text/media compared with their sources.
 
 No threshold was lowered to make a site pass; failing results are left visible in `verification.json`.

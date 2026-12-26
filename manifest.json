@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T17:17:00.590806+00:00",
+  "generatedAt": "2026-12-26T18:55:34.257739+00:00",
   "websiteCount": 19,
   "unavailableCount": 1,
   "layout": "Setiap websites/<slug>/ adalah document root independen; ZIP berisi index.html di root.",
@@ -234,10 +234,10 @@
       "status": "built",
       "root": "websites/kbnk/",
       "archive": "packages/kbnk.zip",
-      "fileCount": 17,
-      "contentBytes": 3002149,
-      "zipBytes": 2672216,
-      "zipSha256": "9af8ff799cee0f863142f3c1cb0d6640552edc35555679c1819be04ae2c0497e"
+      "fileCount": 19,
+      "contentBytes": 3535719,
+      "zipBytes": 3131941,
+      "zipSha256": "f256562cbbcea32fd3a94b338c928dcb2ac82ecfa7b1ab7e9d457c9c7128d0f0"
     }
   ]
 }
